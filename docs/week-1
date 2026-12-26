@@ -62,3 +62,49 @@ A preliminary campus problem and a 4-line problem statement were prepared. Local
 NEXCAMP was proposed as the preferred project. Discussed them with our guide, and picked the most practical one.
 
 
+## 3. Individual Contribution – Kartik Ambhore
+
+**Assigned responsibility:** Project goals, target users, proposed functions, scope, and limitations.
+
+### Work completed
+
+- Converted the proposed project idea into clear initial goals.
+- Identified the main user groups and considered the information or functions each group may require.
+- Defined a manageable first version so that the project can be developed within the available time and resources.
+- Separated core functions from optional future features, particularly the AI-based campus helpdesk.
+- Listed practical limitations involving data access, privacy, internet availability, accuracy, integration, and development resources.
+
+### Proposed project goals
+
+- Provide role-based access to relevant campus information.
+- Make selected notices and attendance information available through one platform.
+- Provide useful dashboards for authorized users.
+- Protect personal information through suitable access controls.
+- Explore an AI-based campus helpdesk using approved information, if feasible.
+
+### Target users and expected use
+
+| User | Proposed use |
+| :--- | :--- |
+| Students | View notices and their own attendance information. |
+| Faculty | Record attendance and publish notices, subject to permissions. |
+| HODs | Review department-level information and summaries. |
+| College management | View institution-level summaries and reports. |
+| Administrator | Manage user accounts, roles, and basic system settings; exact permissions to be finalized. |
+
+### Initial scope
+
+The first version is proposed as a web-based platform with sign-in, role-based access, notices, attendance records, and basic dashboards. An AI campus assistant may be considered as an optional feature after the core functions are assessed.
+
+### Initial limitations
+
+- The system depends on accurate data and authorized access to college information.
+- Internet access may be required for normal use.
+- Personal and academic information must be protected.
+- AI responses, if added, may be incomplete or incorrect and should use approved sources.
+- Integration with existing college systems may be limited by access and compatibility.
+- The project must remain within the team's time, skills, and available resources.
+
+### Outcome
+
+Initial goals, users, scope, and limitations were documented to guide requirements analysis.
