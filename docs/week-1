@@ -1,0 +1,39 @@
+# NEXCAMP – Week 1 Group Documentation
+
+| Project Title: | Group: G-13<br>NEXCAMP – AI-Driven Campus Intelligence System |
+| :--- | :--- |
+| **Institute:** | Panjabrao Deshmukh Polytechnic, Amravati |
+| **Department:** | Computer Engineering |
+| **Milestone:** | Week 1 – Problem Identification and Project Planning |
+| **Reporting Period:** | 15–24 December 2026 |
+| **Group Members:** | Bharat Talekar, Arjun Choudhari, Kartik Ambhore |
+| **Project Guide:** | Ku. S. S. Patil |
+
+---
+
+## 1. Individual Contribution – Bharat Talekar (Group Leader)
+
+**Assigned responsibility:** Project brainstorming, comparison of ideas, and coordination of project selection.
+
+### Work completed
+
+- Reviewed common campus activities and considered difficulties that can arise when notices, attendance details, and student information are maintained in separate places.
+- Brainstormed three possible project ideas:
+  1. **NEXCAMP – AI-Driven Campus Intelligence System:** A role-based platform bringing selected campus information and services together.
+  2. **AI-Powered Campus Helpdesk:** A helpdesk that answers common student and staff questions using approved college information.
+  3. **Smart Academic Monitoring System:** A system that helps authorized staff review attendance and academic progress.
+- Compared the ideas using practical considerations such as usefulness, initial development effort, technical feasibility, and scope for future expansion.
+- Recommended NEXCAMP because it can be developed in stages and can bring multiple related campus functions into one platform.
+- Coordinated the initial discussion of the project direction and identified points that require confirmation from the project guide.
+
+### Initial comparison
+
+| Project idea | Usefulness (1–5) | Ease of initial development (1–5) | Expansion potential (1–5) |
+| :--- | :---: | :---: | :---: |
+| NEXCAMP | 5 | 3 | 5 |
+| AI-Powered Campus Helpdesk | 4 | 4 | 3 |
+| Smart Academic Monitoring System | 4 | 3 | 4 |
+
+### Outcome
+
+NEXCAMP was proposed as the preferred project. Discussed them with our guide, and picked the most practical one.
